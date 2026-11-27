@@ -100,20 +100,6 @@ export default function Navbar({ onNavigate }: NavbarProps) {
       ),
     },
     {
-      id: 'fashion',
-      title: ['Fashion &', 'Lifestyle'],
-      subtitle: 'Indian craftsmanship, wellness, beauty, and lifestyle products for global markets.',
-      path: '/products/fashion-lifestyle/',
-      image: portfolioFashionImg,
-      icon: (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
-          <path d="M4 11h16a1 1 0 0 1 1 1c0 5-4.5 9-9 9s-9-4-9-9a1 1 0 0 1 1-1Z" />
-          <path d="M15 4l-4 7" />
-          <path d="M7 11c0-2 1-4 3-4" />
-        </svg>
-      ),
-    },
-    {
       id: 'apparel',
       title: ['Apparel &', 'Textiles'],
       subtitle: 'Indian textiles, fabrics and finished products for global markets.',
@@ -125,6 +111,20 @@ export default function Navbar({ onNavigate }: NavbarProps) {
           <line x1="4" y1="15" x2="20" y2="15" />
           <line x1="10" y1="3" x2="8" y2="21" />
           <line x1="16" y1="3" x2="14" y2="21" />
+        </svg>
+      ),
+    },
+    {
+      id: 'fashion',
+      title: ['Fashion &', 'Lifestyle'],
+      subtitle: 'Indian craftsmanship, wellness, beauty, and lifestyle products for global markets.',
+      path: '/products/fashion-lifestyle/',
+      image: portfolioFashionImg,
+      icon: (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4">
+          <path d="M4 11h16a1 1 0 0 1 1 1c0 5-4.5 9-9 9s-9-4-9-9a1 1 0 0 1 1-1Z" />
+          <path d="M15 4l-4 7" />
+          <path d="M7 11c0-2 1-4 3-4" />
         </svg>
       ),
     },

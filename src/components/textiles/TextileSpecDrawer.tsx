@@ -85,7 +85,7 @@ export default function TextileSpecDrawer({
                 </span>
                 <span className="text-[#252527]">·</span>
                 <span className="text-[9px] font-mono bg-white/5 text-[#A5A19A] px-2 py-0.5 rounded border border-white/5">
-                  Indian Handloom & Heritage
+                  {product.subcategory || 'Indian Export Textiles'}
                 </span>
               </div>
               <h2 className="text-2xl md:text-3xl font-heading text-[#F5F2EC] font-medium leading-tight">

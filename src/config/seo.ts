@@ -404,14 +404,14 @@ export const seoConfigs: Record<string, PageSEOConfig> = {
         {
           '@type': 'ListItem',
           position: 2,
-          name: 'Regional Handloom Running Fabrics & Artisan Yardage',
-          url: `${SITE_BASE_URL}/products/apparel-textiles/pochampally-ikat-fabric/`,
+          name: 'Home Textiles from Karur',
+          url: `${SITE_BASE_URL}/products/apparel-textiles/`,
         },
         {
           '@type': 'ListItem',
           position: 3,
           name: 'Cotton & Handloom Linen Fabrics',
-          url: `${SITE_BASE_URL}/products/apparel-textiles/woven-cotton-linen-fabrics/`,
+          url: `${SITE_BASE_URL}/products/apparel-textiles/`,
         },
       ],
     },

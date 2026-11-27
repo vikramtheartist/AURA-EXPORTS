@@ -16,7 +16,9 @@ import {
   MapPin,
   X,
   Sparkles,
-  Layers
+  Layers,
+  Check,
+  PackageCheck
 } from 'lucide-react';
 import SEOHead from '../components/SEOHead';
 import Breadcrumbs from '../components/procurement/Breadcrumbs';
@@ -71,10 +73,14 @@ export default function ApparelTextilesPage() {
     }
   };
 
+  const handleViewSpecifications = (product: TextileProductSpec) => {
+    setSelectedProductForDrawer(product);
+  };
+
   const filterTabs = [
     { id: 'all', label: 'All Textiles', count: institutionalTextileProducts.length },
+    { id: 'home-textiles', label: 'Home Textiles', count: 4 },
     { id: 'silk', label: 'Silk Sarees & Heritage', count: 1 },
-    { id: 'handloom', label: 'Regional Handlooms', count: 1 },
     { id: 'cotton-linen', label: 'Organic Cotton & Linen', count: 1 },
   ];
 
@@ -82,8 +88,8 @@ export default function ApparelTextilesPage() {
     return institutionalTextileProducts.filter((product) => {
       let matchesCategory = true;
       if (selectedCategory === 'silk') matchesCategory = product.category.includes('SILK');
-      else if (selectedCategory === 'handloom') matchesCategory = product.category.includes('HANDLOOM');
-      else if (selectedCategory === 'cotton-linen') matchesCategory = product.category.includes('COTTON');
+      else if (selectedCategory === 'cotton-linen') matchesCategory = product.category === 'COTTON & LINEN TEXTILES';
+      else if (selectedCategory === 'home-textiles') matchesCategory = product.category === 'HOME TEXTILES';
 
       const q = searchQuery.toLowerCase().trim();
       if (!q) return matchesCategory;
@@ -92,6 +98,7 @@ export default function ApparelTextilesPage() {
         product.cardTitle.toLowerCase().includes(q) ||
         product.category.toLowerCase().includes(q) ||
         product.origin.displayOrigin.toLowerCase().includes(q) ||
+        (product.tagline && product.tagline.toLowerCase().includes(q)) ||
         product.cardForms.some((f) => f.toLowerCase().includes(q));
 
       return matchesCategory && matchesSearch;
@@ -107,6 +114,13 @@ export default function ApparelTextilesPage() {
       products: 'Silk Sarees, Heritage Weaves & Contrast Borders',
     },
     {
+      id: 'karur-home-textiles',
+      corridor: 'Karur Cotton & Home Textile Hub',
+      state: 'Tamil Nadu',
+      craft: 'High-Volume Precision Weaving, Ring-Spun Terry & Export Hemming',
+      products: 'Cotton Bedsheets, Luxury Towels, Cushion Covers & Dining Linens',
+    },
+    {
       id: 'telangana-odisha',
       corridor: 'Telangana & Odisha Handloom Basin',
       state: 'Telangana, MP & Odisha',
@@ -119,6 +133,29 @@ export default function ApparelTextilesPage() {
       state: 'Tamil Nadu & Gujarat',
       craft: 'Organic Spinning, Sanforization & Low-Impact Dyeing',
       products: 'Organic Cotton Poplin, Khadi Slub Weaves & Natural Linen Blends',
+    },
+  ];
+
+  const customisationCapabilities = [
+    {
+      title: 'Fabric and material selection',
+      desc: '100% combed cotton, long-staple cotton, natural slub weaves, and linen blends selected for specific hand-feel and endurance.',
+    },
+    {
+      title: 'Dimensions and sizing',
+      desc: 'Standard international sizing (US, UK, EU, Gulf) and bespoke dimensional cuts for mattresses, tables, and cushions.',
+    },
+    {
+      title: 'Colours and patterns',
+      desc: 'Custom dye lots, reactive Pantone matching, yarn-dyed stripes, subtle jacquards, and structured surface textures.',
+    },
+    {
+      title: 'Branding and private-label packaging',
+      desc: 'Woven brand labels, barcode care tags, presentation belly bands, self-fabric pouches, and retail carton packaging.',
+    },
+    {
+      title: 'Bulk and repeat-order sourcing',
+      desc: 'Consistent batch-to-batch reproducibility, scheduled production pipelines, and consolidated containerized export shipments.',
     },
   ];
 
@@ -331,13 +368,13 @@ export default function ApparelTextilesPage() {
           </div>
         </div>
 
-        {/* 3-Tile Responsive Product Grid */}
+        {/* Responsive Product Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
           {filteredProducts.map((product) => (
             <TextileProductCard
               key={product.id}
               product={product}
-              onViewSpecifications={(p) => setSelectedProductForDrawer(p)}
+              onViewSpecifications={handleViewSpecifications}
               onRequestQuotation={(p) => {
                 setSelectedProductForRFQ(p);
                 setRfqInitialMode('quotation');
@@ -460,6 +497,76 @@ export default function ApparelTextilesPage() {
       </section>
 
       {/* =========================================================================
+          SECTION 03B — BUYER SPECIFICATIONS & CUSTOMISATION CAPABILITIES
+          ========================================================================= */}
+      <section className="w-full py-16 px-6 md:px-12 lg:px-20 relative bg-[#0A0A0B] border-t border-[#1E1E22]" id="textile-customisation-specs">
+        <div className="max-w-7xl mx-auto">
+          <div className="rounded-3xl border border-[#1E1E22] bg-[#141416] p-7 sm:p-10 shadow-2xl relative overflow-hidden">
+            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-[#1E1E22] mb-8">
+              <div>
+                <div className="inline-flex items-center gap-2 bg-[#D4AF37]/10 border border-[#D4AF37]/25 rounded-full px-3 py-1 mb-2">
+                  <PackageCheck className="h-3.5 w-3.5 text-[#D4AF37]" />
+                  <span className="text-[10px] font-mono text-[#D4AF37] tracking-wider uppercase font-bold">
+                    SPECIFICATION & PRIVATE LABEL
+                  </span>
+                </div>
+                <h3 className="text-2xl sm:text-3xl font-heading text-[#F5F2EC] font-normal leading-tight">
+                  Built Around Your Requirements
+                </h3>
+                <p className="text-xs sm:text-sm text-[#A5A19A] font-light mt-1 max-w-xl leading-relaxed">
+                  Tailored specifications across home textiles, silk weaves, and sustainable apparel yardage.
+                </p>
+              </div>
+
+              <div className="flex items-center gap-3 w-full lg:w-auto">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedProductForRFQ(institutionalTextileProducts[3]);
+                    setRfqInitialMode('quotation');
+                  }}
+                  className="w-full lg:w-auto px-6 py-3 rounded-xl bg-[#E2BC86] hover:bg-[#d4a86a] text-[#0A0A0B] font-bold text-xs font-mono uppercase tracking-wider transition-all cursor-pointer shadow-md"
+                >
+                  Request a Sourcing Quote
+                </button>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5 mb-8">
+              {customisationCapabilities.map((cap, cIdx) => (
+                <div key={cIdx} className="p-4 rounded-2xl bg-[#0A0A0B] border border-[#1E1E22] flex flex-col justify-between">
+                  <div>
+                    <span className="text-[10px] font-mono text-[#D4AF37] uppercase font-bold mb-1.5 block">
+                      OPTION 0{cIdx + 1}
+                    </span>
+                    <h5 className="text-sm font-semibold text-[#F5F2EC] mb-2 leading-snug">
+                      {cap.title}
+                    </h5>
+                    <p className="text-xs text-[#A5A19A] font-light leading-relaxed">
+                      {cap.desc}
+                    </p>
+                  </div>
+                  <div className="mt-3 pt-2 border-t border-white/5">
+                    <span className="text-[10px] font-mono text-[#77736C] uppercase">
+                      Available on request
+                    </span>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Clear Supporting Note */}
+            <div className="rounded-2xl bg-[#0A0A0B] border border-[#D4AF37]/25 p-4 sm:p-5 flex items-center gap-3.5">
+              <ShieldCheck className="h-5 w-5 text-[#D4AF37] shrink-0" />
+              <p className="text-xs sm:text-sm text-[#F5F2EC]/90 font-light leading-relaxed">
+                <strong className="text-[#E2BC86] font-medium">Clear Sourcing Transparency:</strong> Detailed specifications, GSM options, certifications and packaging formats are tailored to buyer requirements and confirmed during order finalisation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================================================
           SECTION 04 — REGIONAL TEXTILE CORRIDORS
           ========================================================================= */}
       <section className="w-full py-24 px-6 md:px-12 lg:px-20 relative bg-[#0A0A0B] border-t border-[#1E1E22]" id="textile-weaving-corridors">
@@ -483,7 +590,7 @@ export default function ApparelTextilesPage() {
             <div className="w-24 h-[1px] bg-gradient-to-r from-transparent via-[#D4AF37]/40 to-transparent mt-6" />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {textileCorridors.map((corridor) => (
               <div
                 key={corridor.id}
@@ -728,8 +835,11 @@ export default function ApparelTextilesPage() {
                         onChange={(e) => setFormData({ ...formData, productOfInterest: e.target.value })}
                         className="w-full bg-[#0A0A0B] border border-[#1E1E22] rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-[#D4AF37]"
                       >
+                        <option value="Cotton Bedsheets (Karur Collection)">Cotton Bedsheets (Karur Collection)</option>
+                        <option value="Cotton Towels (Karur Collection)">Cotton Towels (Karur Collection)</option>
+                        <option value="Cushion Covers (Karur Collection)">Cushion Covers (Karur Collection)</option>
+                        <option value="Table Linen (Karur Collection)">Table Linen (Karur Collection)</option>
                         <option value="Authentic Kanchipuram Silk Sarees">Authentic Kanchipuram Silk Sarees</option>
-                        <option value="Regional Handloom Running Fabrics & Artisan Yardage">Regional Handloom Running Fabrics & Artisan Yardage</option>
                         <option value="Organic Cotton & Handloom Linen Fabrics">Organic Cotton & Handloom Linen Fabrics</option>
                         <option value="Custom Mill Woven Fabric Development">Custom Mill Woven Fabric Development</option>
                       </select>
@@ -767,7 +877,7 @@ export default function ApparelTextilesPage() {
                       rows={2}
                       value={formData.technicalRequirements}
                       onChange={(e) => setFormData({ ...formData, technicalRequirements: e.target.value })}
-                      placeholder="Specify required fibre composition (100% cotton, mulberry silk), GSM, width (44–58 in), Pantone color codes, or GOTS transaction certificate requirements."
+                      placeholder="Specify product types (bedsheets, towels, cushion covers, table linen, or fabrics), required dimensions, GSM or yarn counts, Pantone colours, or private-label packaging requirements."
                       className="w-full bg-[#0A0A0B] border border-[#1E1E22] rounded-xl p-3 text-xs text-white placeholder-white/30 focus:outline-none focus:border-[#D4AF37]"
                     />
                   </div>

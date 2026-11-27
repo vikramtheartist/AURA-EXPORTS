@@ -66,51 +66,6 @@ export const productCategories: ProductCategory[] = [
     productCount: 1,
   },
   {
-    slug: 'fashion-lifestyle',
-    name: 'Fashion & Lifestyle',
-    shortName: 'Fashion & Lifestyle',
-    headline: 'Indian Craftsmanship. Global Style.',
-    description:
-      'Discover an expressive collection of Indian-inspired jewelry, handcrafted accessories and lifestyle products, bringing traditional artistry and contemporary design to international markets.',
-    sourcingPhilosophy:
-      'Bridging India\'s master jewelry artisans, Kundan ateliers, temple craftsmanship, and tribal metallurgists with international distributors, boutiques, and fashion brands.',
-    featuredImage: fashionHeroImg,
-    badge: 'Artisanal Jewelry & Lifestyle',
-    procurementLens: {
-      title: 'What Buyers Can Define',
-      description:
-        'Jewelry and fashion accessory production runs are configured around brand design books, target price architecture, and regional regulatory compliance:',
-      definableFields: [
-        'Category Vertical (Temple Jewelry, Kundan & Meenakari, Oxidized & Tribal, Contemporary Fashion, Artisan Bags, Lifestyle Objects)',
-        'Base Metal Alloy & Finish (Antique gold-tone, brass, German silver, oxidized silver finish, lacquer coating)',
-        'Ornamental Detailing (Synthetic polki/kundan stones, enamel/meenakari hues, glass beads, ghungroo drops)',
-        'Private Label Branding (Laser engraving, embossed custom metal tags, branded presentation cards)',
-        'Packaging Configuration (Anti-tarnish bio-polybags, velvet pouches, rigid presentation gift boxes)',
-        'Destination Compliance (EU REACH, Prop 65, Nickel-free & Lead-safe lab testing on request)',
-        'Production Batch Runs & Wholesale MOQs',
-      ],
-    },
-    productCount: 8,
-  },
-  {
-    slug: 'jewelry', // Compatibility alias
-    name: 'Fashion & Lifestyle',
-    shortName: 'Fashion & Lifestyle',
-    headline: 'Indian Craftsmanship. Global Style.',
-    description:
-      'Discover an expressive collection of Indian-inspired jewelry, handcrafted accessories and lifestyle products.',
-    sourcingPhilosophy:
-      'Bridging heritage South Indian casting artisans with contemporary European and American retail standards.',
-    featuredImage: fashionHeroImg,
-    badge: 'Artisanal Metallurgy & Lifestyle',
-    procurementLens: {
-      title: 'What Buyers Can Define',
-      description: 'Jewelry production runs are configured around brand design books.',
-      definableFields: ['Base Metal Alloy', 'Surface Plating', 'Private Label Branding'],
-    },
-    productCount: 8,
-  },
-  {
     slug: 'apparel-textiles',
     name: 'Apparel & Textiles',
     shortName: 'Apparel & Textiles',
@@ -159,6 +114,51 @@ export const productCategories: ProductCategory[] = [
       ],
     },
     productCount: 15,
+  },
+  {
+    slug: 'fashion-lifestyle',
+    name: 'Fashion & Lifestyle',
+    shortName: 'Fashion & Lifestyle',
+    headline: 'Indian Craftsmanship. Global Style.',
+    description:
+      'Discover an expressive collection of Indian-inspired jewelry, handcrafted accessories and lifestyle products, bringing traditional artistry and contemporary design to international markets.',
+    sourcingPhilosophy:
+      'Bridging India\'s master jewelry artisans, Kundan ateliers, temple craftsmanship, and tribal metallurgists with international distributors, boutiques, and fashion brands.',
+    featuredImage: fashionHeroImg,
+    badge: 'Artisanal Jewelry & Lifestyle',
+    procurementLens: {
+      title: 'What Buyers Can Define',
+      description:
+        'Jewelry and fashion accessory production runs are configured around brand design books, target price architecture, and regional regulatory compliance:',
+      definableFields: [
+        'Category Vertical (Temple Jewelry, Kundan & Meenakari, Oxidized & Tribal, Contemporary Fashion, Artisan Bags, Lifestyle Objects)',
+        'Base Metal Alloy & Finish (Antique gold-tone, brass, German silver, oxidized silver finish, lacquer coating)',
+        'Ornamental Detailing (Synthetic polki/kundan stones, enamel/meenakari hues, glass beads, ghungroo drops)',
+        'Private Label Branding (Laser engraving, embossed custom metal tags, branded presentation cards)',
+        'Packaging Configuration (Anti-tarnish bio-polybags, velvet pouches, rigid presentation gift boxes)',
+        'Destination Compliance (EU REACH, Prop 65, Nickel-free & Lead-safe lab testing on request)',
+        'Production Batch Runs & Wholesale MOQs',
+      ],
+    },
+    productCount: 8,
+  },
+  {
+    slug: 'jewelry', // Compatibility alias
+    name: 'Fashion & Lifestyle',
+    shortName: 'Fashion & Lifestyle',
+    headline: 'Indian Craftsmanship. Global Style.',
+    description:
+      'Discover an expressive collection of Indian-inspired jewelry, handcrafted accessories and lifestyle products.',
+    sourcingPhilosophy:
+      'Bridging heritage South Indian casting artisans with contemporary European and American retail standards.',
+    featuredImage: fashionHeroImg,
+    badge: 'Artisanal Metallurgy & Lifestyle',
+    procurementLens: {
+      title: 'What Buyers Can Define',
+      description: 'Jewelry production runs are configured around brand design books.',
+      definableFields: ['Base Metal Alloy', 'Surface Plating', 'Private Label Branding'],
+    },
+    productCount: 8,
   },
 ];
 
