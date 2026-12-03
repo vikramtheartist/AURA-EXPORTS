@@ -3,6 +3,7 @@ import blackPepperImg from '../assets/images/agro_black_pepper.jpg';
 import cardamomImg from '../assets/images/agro_cardamom.jpg';
 import cuminImg from '../assets/images/agro_cumin.jpg';
 import chilliesImg from '../assets/images/agro_chillies.jpg';
+import chilliPowderImg from '../assets/images/agro_chilli_powder.jpg';
 import moringaImg from '../assets/images/agro_moringa.jpg';
 import grainsImg from '../assets/images/agro_grains.jpg';
 
@@ -1159,6 +1160,231 @@ export const institutionalAgroProducts: InstitutionalProduct[] = [
       quotationRequired: true,
       sampleEnquiryEnabled: true,
       ctaLabel: 'REQUEST RED CHILLI QUOTATION',
+    },
+  },
+
+  // =========================================================================
+  // PRODUCT 05B — GUNTUR CHILLI POWDER
+  // =========================================================================
+  {
+    id: 'guntur-chilli-powder',
+    name: 'Guntur Single-Origin Red Chilli Powder',
+    cardTitle: 'Guntur Chilli Powder',
+    cardDescription: 'Pure stemless Guntur red chilli powder calibrated across S4 Sannam and Teja S17 heat, colour and mesh grades.',
+    cardForms: ['S4 Sannam (35k SHU)', 'Teja S17 (65k SHU)', 'Cryo-Milled', '+ More'],
+    category: 'SPICES & SEASONINGS',
+    subcategory: 'Chilli Powder',
+    botanicalName: 'Capsicum annuum',
+    hsnCodes: [
+      {
+        form: 'Ground / Crushed Chilli Powder',
+        code: '09042211',
+        verificationStatus: 'PENDING_VERIFICATION',
+        note: 'Proposed tariff code for crushed or ground Capsicum; subject to customs verification.',
+      },
+    ],
+    origin: {
+      country: 'India',
+      state: 'Andhra Pradesh',
+      regions: ['Guntur', 'Prakasam'],
+      displayOrigin: 'Guntur, Andhra Pradesh, India.',
+    },
+    grade: 'Guntur S4 Sannam & Teja S17 · Stemless Cold-Milled (40–80 Mesh)',
+    gradesAvailable: [
+      'Guntur Sannam S4 Powder — Balanced Heat & Rich Red Color (30,000–45,000 SHU · 60–80 ASTA)',
+      'Guntur Teja S17 Powder — Extra Hot Industrial Grade (50,000–75,000 SHU · 55–70 ASTA)',
+      'Guntur 334 / Wonder Hot — Mild Pungency & Deep Natural Crimson',
+      'Steam-Sterilized Low-Microbial Culinary & Foodservice Grade',
+      'Custom Standardized SHU & ASTA Blend Lots',
+    ],
+    image: chilliPowderImg,
+    availableForms: [
+      'Guntur Sannam S4 Powder (40–60 Mesh)',
+      'Guntur Teja S17 Extra-Hot Powder (40–80 Mesh)',
+      'Stemless Cryo-Milled Fine Powder',
+      'Steam-Sterilized Export Grade Powder',
+      'Custom ASTA / SHU Standardized Blends',
+    ],
+    primaryApplications: [
+      'Commercial Spice Blends, Curry Powders & Meat Rubs',
+      'Hot Sauces, Marinades, Salsas & Ready-to-Eat Meals',
+      'Snack Seasoning Dusts & Savoury Food Coating',
+      'Private-Label Retail Pouches, Jars & Foodservice Containers',
+    ],
+    overviewDescription:
+      'Sourced exclusively from Guntur’s semi-arid black cotton soils in Andhra Pradesh, our chilli powder is ground from carefully destemmed, sun-cured Guntur S4 Sannam and S17 Teja pods. Controlled low-temperature milling prevents thermal scorching, preserving natural crimson capsanthin pigments, clean capsaicin heat, and sharp aroma without artificial colorants or fillers.',
+    physicalParameters: [
+      {
+        parameter: 'Visual Appearance & Hue',
+        specification: 'Vibrant bright red to deep crimson free-flowing fine powder; free from lumps, caking or visible insect fragments',
+        testMethodOrEvidence: 'ASTA Visual & Sieve Inspection',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Particle Granulometry (Mesh Size)',
+        specification: '95% minimum passing through 40 to 80 BSS Mesh (configurable per buyer milling specification)',
+        testMethodOrEvidence: 'Vibratory Sieve Analysis (ISO 3588)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Moisture Content',
+        specification: 'Maximum 8.5% – 9.5% (w/w)',
+        testMethodOrEvidence: 'Toluene Distillation (ISO 939)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Acid-Insoluble Ash (Sand/Silica)',
+        specification: 'Maximum 1.0% – 1.25%',
+        testMethodOrEvidence: 'Acid Hydrolysis Assay (ISO 930)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Extraneous Matter / Calyx & Stems',
+        specification: 'Nil / Pods completely destemmed & optically cleaned prior to grinding',
+        testMethodOrEvidence: 'ASTA Cleanliness Protocol & Magnet / Metal Detection',
+        status: 'VERIFIED',
+      },
+    ],
+    chemicalParameters: [
+      {
+        parameter: 'Pungency / Capsaicin Content (SHU)',
+        specification: 'Sannam S4: 30,000–45,000 SHU · Teja S17: 50,000–75,000 SHU',
+        testMethodOrEvidence: 'HPLC Scoville Heat Unit Assay (ASTA 21.0)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Extractable Color Value (ASTA)',
+        specification: '55 – 85 ASTA Units (Variety & harvest calibrated)',
+        testMethodOrEvidence: 'Spectrophotometric Assay (ASTA 20.1)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Total Ash',
+        specification: 'Maximum 7.5% – 8.0%',
+        testMethodOrEvidence: 'Muffle Furnace Ashing (ISO 928)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Non-Volatile Ether Extract (NVEE)',
+        specification: 'Minimum 12.0%',
+        testMethodOrEvidence: 'Solvent Extraction Assay (ISO 1108)',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Total Aflatoxin (B1 + B2 + G1 + G2) & Ochratoxin A',
+        specification: '< 10 ppb Total (< 5 ppb Aflatoxin B1 EU limit available on contracted batch testing)',
+        testMethodOrEvidence: 'HPLC / LC-MS/MS Fluorometric Assay',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Synthetic Dyes (Sudan I–IV, Para Red, Rhodamine B)',
+        specification: 'Negative / Not Detected (100% natural, adulteration free)',
+        testMethodOrEvidence: 'LC-MS/MS Multi-Dye Screen',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Ethylene Oxide (EtO) & Pesticide Residues',
+        specification: 'EtO Free; compliant with EU Regulation (EC) 396/2005 limits on buyer contract',
+        testMethodOrEvidence: 'GC-MS/MS & LC-MS/MS Screen',
+        status: 'BUYER_SPEC_REQUIRED',
+      },
+    ],
+    microbiologicalParameters: [
+      {
+        parameter: 'Total Plate Count (TPC)',
+        specification: '< 100,000 CFU/g (Steam-sterilized lots < 10,000 CFU/g available)',
+        testMethodOrEvidence: 'ISO 4833-1 / FDA-BAM',
+        status: 'AVAILABLE_ON_REQUEST',
+      },
+      {
+        parameter: 'Yeast & Mould',
+        specification: '< 1,000 CFU/g (Steam-sterilized < 100 CFU/g)',
+        testMethodOrEvidence: 'ISO 21527-2',
+        status: 'AVAILABLE_ON_REQUEST',
+      },
+      {
+        parameter: 'Salmonella spp.',
+        specification: 'Absent in 25g',
+        testMethodOrEvidence: 'ISO 6579 / FDA-BAM',
+        status: 'VERIFIED',
+      },
+      {
+        parameter: 'Escherichia coli',
+        specification: '< 10 CFU/g / Absent',
+        testMethodOrEvidence: 'ISO 16649-2',
+        status: 'VERIFIED',
+      },
+    ],
+    qualityDocumentationNote:
+      'Every lot of Guntur Chilli Powder is cryo/cold-milled from stemless chillies that pass metal detection (Fe, Non-Fe, SS) and is supported by Sudan-free and Aflatoxin lab testing.',
+    packagingOptions: [
+      {
+        format: '25 kg Multi-Layer Kraft Paper Bags',
+        description: 'Multi-wall kraft sacks lined with sealed food-grade polyethylene inner moisture barrier.',
+        suitability: 'Industrial spice blenders, commercial kitchens, and bulk repacking.',
+      },
+      {
+        format: '20 kg Vacuum Foil Export Cartons',
+        description: 'Metallized high-barrier vacuum inner pouches inside 5-ply corrugated cartons preventing ASTA colour oxidation.',
+        suitability: 'Extended maritime transit requiring peak vibrant crimson colour preservation.',
+      },
+      {
+        format: 'Private-Label Retail Pouches & Foodservice Packs',
+        description: 'Stand-up zipper barrier pouches (100g–1kg), catering poly-jars, and bulk 5kg bags.',
+        suitability: 'Supermarket private label brands and Horeca distributors.',
+      },
+    ],
+    logistics: {
+      indicativeMOQ: '1 Metric Ton (Multi-spice consolidated FCL/LCL trials supported)',
+      containerCapacity:
+        'Indicative capacity: 16 – 18 MT net per 20-foot FCL container (bags/cartons), subject to palletization and packaging format',
+      indicativeDispatch: '2–3 weeks from order confirmation, custom milling schedule & COA approval',
+      portsOfDispatch: ['Chennai Port (INMAA)', 'Krishnapatnam Port (INKRI)', 'Nhava Sheva (INNSA)'],
+      logisticsDisclaimer:
+        'Vacuum foil cartons or nitrogen-flushed barrier bags are recommended for hot humid transit corridors to prevent caking and preserve ASTA colour.',
+    },
+    tradeRegulatory: {
+      hsnSummary: '0904.22.11 (Chilli Powder — Ground Capsicum annuum)',
+      exportRegistrations: [
+        'Spices Board of India Registered Exporter',
+        'FSSAI Central Export License',
+      ],
+      requiredDocumentation: [
+        'Commercial Invoice & Packing List',
+        'Bill of Lading',
+        'Certificate of Origin',
+        'Phytosanitary Certificate',
+        'Sudan Dye Free Declaration (I–IV)',
+        'Aflatoxin & Microbiological Test Report (COA)',
+      ],
+      destinationComplianceNotes: [
+        'Compliant with EU Commission Regulation (EC) 2023/915 on aflatoxin limits and Sudan dye screening.',
+        'US-FDA macro-cleanliness and spice safety compliance.',
+        'GSO / GCC spice packaging & shelf-life labelling compliant.',
+      ],
+      cepaTariffNote:
+        'Preferential UAE CEPA tariff clearance subject to rules of origin verification and valid Certificate of Origin.',
+    },
+    customRequirements: {
+      customGradesSupported: [
+        'Stemless Extra-Hot Guntur Teja (60,000+ SHU)',
+        'Custom Mesh Sizing (Coarse 30 Mesh to Micro-Fine 80 Mesh)',
+        'Steam-Sterilized Low-TPC Specifications',
+      ],
+      specificAssays: [
+        'HPLC Capsaicinoid & Scoville Verification',
+        'ASTA 20.1 Color Value Certificate & LC-MS/MS Sudan Screen',
+      ],
+      packagingTailoring:
+        'Nitrogen-flushed foil barrier pouches, vacuum brick cartons, and anti-caking moisture protection.',
+      privateLabelEnquiries:
+        'Full private-label consumer pouch, shaker, and tin packaging with multilingual ingredient compliance.',
+    },
+    commercial: {
+      priceVisible: false,
+      quotationRequired: true,
+      sampleEnquiryEnabled: true,
+      ctaLabel: 'REQUEST CHILLI POWDER QUOTATION',
     },
   },
 

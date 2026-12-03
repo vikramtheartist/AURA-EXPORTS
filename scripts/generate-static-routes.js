@@ -82,6 +82,18 @@ const routes = [
     canonical: 'https://auraexport.co/products/agro-products/rice-basmati-non-basmati/',
   },
   {
+    path: '/products/agro-products/guntur-chilli-powder',
+    title: 'Guntur Chilli Powder (Single-Origin) Wholesale Exporter India | Chillies & Chilli Products | AURA',
+    description: 'Single-origin Guntur red chilli powder milled from destemmed sun-cured pods. Available in S4 Sannam (balanced heat & colour) and Teja S17 (extra pungent) across 40–80 mesh specifications.',
+    canonical: 'https://auraexport.co/products/agro-products/guntur-chilli-powder/',
+  },
+  {
+    path: '/products/agro-products/chilli-powder',
+    title: 'Guntur Chilli Powder (Single-Origin) Wholesale Exporter India | Chillies & Chilli Products | AURA',
+    description: 'Single-origin Guntur red chilli powder milled from destemmed sun-cured pods. Available in S4 Sannam (balanced heat & colour) and Teja S17 (extra pungent) across 40–80 mesh specifications.',
+    canonical: 'https://auraexport.co/products/agro-products/guntur-chilli-powder/',
+  },
+  {
     path: '/products/fashion-lifestyle',
     title: 'Indian Fashion & Lifestyle Exporter | Artisanal Jewellery & Wellness | AURA',
     description: 'B2B export of Indian artisanal jewellery, temple jewelry, Kundan, contemporary CZ, and wellness products crafted for global luxury markets.',

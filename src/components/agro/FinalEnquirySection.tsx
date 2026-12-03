@@ -283,6 +283,7 @@ export default function FinalEnquirySection({ onOpenModal }: FinalEnquirySection
                       <option value="Alleppey Green Cardamom (Kerala)">Alleppey Green Cardamom (Kerala)</option>
                       <option value="Optical Sortex Cumin (Gujarat & Rajasthan)">Optical Sortex Cumin (Gujarat & Rajasthan)</option>
                       <option value="Guntur & Byadgi Red Chillies (Andhra & Karnataka)">Guntur & Byadgi Red Chillies (Andhra & Karnataka)</option>
+                      <option value="Guntur Chilli Powder (Andhra Pradesh)">Guntur Chilli Powder (Andhra Pradesh)</option>
                       <option value="Pure Moringa Leaf Powder (Tamil Nadu)">Pure Moringa Leaf Powder (Tamil Nadu)</option>
                       <option value="Custom Agricultural Commodity Sourcing">Custom Commodity / Multiple Products</option>
                     </select>

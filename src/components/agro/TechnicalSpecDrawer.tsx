@@ -201,6 +201,35 @@ const PRODUCT_SPEC_CONFIGS: Record<string, ProductSpecConfig> = {
     ],
   },
 
+  'guntur-chilli-powder': {
+    eyebrow: 'EXPORT PRODUCT',
+    description: 'Pure stemless Guntur red chilli powder, cold-milled to retain natural crimson color, sharp capsaicin heat, and high purity.',
+    badges: {
+      origin: { label: 'Single Origin', sub: 'Guntur, India' },
+      grade: { label: 'Export Grade', sub: 'S4 / Teja S17' },
+      packaging: { label: 'Custom', sub: 'Packaging' },
+    },
+    keySpecs: [
+      { id: 'pungency', icon: 'flask', label: 'Pungency (SHU)', value: '30,000 – 75,000' },
+      { id: 'color-value', icon: 'sparkle', label: 'Color Value', value: '55 – 85 ASTA' },
+      { id: 'moisture', icon: 'droplet', label: 'Moisture', value: '≤ 9.0%' },
+      { id: 'mesh-fineness', icon: 'shield', label: 'Granulometry', value: '40 – 80 Mesh' },
+    ],
+    forms: [
+      { id: 's4-sannam', name: 'Sannam S4 Grade', iconType: 'powder' },
+      { id: 'teja-s17', name: 'Teja S17 Extra Hot', iconType: 'powder' },
+      { id: 'wonder-hot', name: '334 Wonder Hot', iconType: 'powder' },
+      { id: 'cryo-milled', name: 'Cryo-Milled', iconType: 'whole' },
+      { id: 'steam-sterilized', name: 'Steam Sterilized', iconType: 'flakes' },
+    ],
+    packagingSummary: '25 kg multi-wall kraft bags with poly liner, 20 kg vacuum foil cartons, or private-label pouches.',
+    exportReadiness: [
+      'Export documentation & compliance',
+      'HSN 09042211 · Sudan-Free',
+      'Custom specifications available',
+    ],
+  },
+
   'moringa-leaf-powder': {
     eyebrow: 'EXPORT PRODUCT',
     description: 'Shadow-dried, micro-pulverized whole leaf powder without carriers or additives, lab-tested for maximum purity.',

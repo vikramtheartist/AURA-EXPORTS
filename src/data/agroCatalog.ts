@@ -4,6 +4,7 @@ import { CatalogProduct, AgroCategoryItem } from '../types/catalog';
 import agroHeroImg from '../assets/images/agro_products_hero.jpg';
 import spicesImg from '../assets/images/agro_spices.jpg';
 import chilliesImg from '../assets/images/agro_chillies.jpg';
+import chilliPowderImg from '../assets/images/agro_chilli_powder.jpg';
 import freshProduceImg from '../assets/images/agro_fresh_produce.jpg';
 import moringaImg from '../assets/images/agro_moringa.jpg';
 import grainsImg from '../assets/images/agro_grains.jpg';
@@ -42,8 +43,8 @@ export const agroCategories: AgroCategoryItem[] = [
     shortDescription: 'Vibrant whole dried red chillies, crushed chilli flakes and pulverized powders calibrated for pungency and color.',
     image: chilliesImg,
     productCountText: '4 Export Varieties',
-    highlights: ['Guntur & Byadgi Varieties', 'Stemless & With Stem', 'Crushed Flakes (Pizza & Retail)', 'ASTA Color Calibrated'],
-    featuredProducts: ['dried-red-chillies', 'red-chilli-powder', 'chilli-flakes'],
+    highlights: ['Guntur & Byadgi Varieties', 'Guntur Chilli Powder (S4 / Teja S17)', 'Crushed Flakes (Pizza & Retail)', 'ASTA Color Calibrated'],
+    featuredProducts: ['dried-red-chillies', 'guntur-chilli-powder', 'chilli-flakes'],
   },
   {
     id: 'fresh-produce',
@@ -363,6 +364,39 @@ export const masterCatalogProducts: CatalogProduct[] = [
     enquiryEnabled: true,
     primaryApplications: ['Hot Sauce & Condiment Processing', 'Paprika & Capsaicin Extraction', 'Industrial Seasonings & Meat Processing', 'Retail Packaging'],
     exportGateways: ['Chennai Port (INMAA)', 'Krishnapatnam Port (INKRI)', 'Mundra Port (INMUN)'],
+    supportedIncoterms: ['FOB', 'CIF', 'CFR'],
+  },
+  {
+    id: 'guntur-chilli-powder',
+    name: 'Guntur Chilli Powder (Single-Origin)',
+    slug: 'guntur-chilli-powder',
+    botanicalOrMaterialName: 'Capsicum Annuum (Ground)',
+    category: 'Agro Products',
+    categorySlug: 'agro-products',
+    subcategory: 'Chillies & Chilli Products',
+    subcategoryId: 'chillies',
+    tagline: 'Stemless cold-milled Guntur S4 Sannam and Teja S17 chilli powder calibrated for sharp pungency and vivid natural crimson colour.',
+    description: 'Single-origin Guntur red chilli powder milled from destemmed sun-cured pods. Available in S4 Sannam (balanced heat & colour) and Teja S17 (extra pungent) across 40–80 mesh specifications.',
+    detailedOverview: 'Sourced directly from Andhra Pradesh’s renowned Guntur spice corridor, our red chilli powder undergoes optical pod cleaning, stem removal, metal detection, and controlled-temperature grinding to preserve natural capsanthin carotenoids and clean capsaicin pungency. Every export batch can be tested for Aflatoxin compliance and verified 100% free of synthetic Sudan dyes.',
+    image: chilliPowderImg,
+    formats: ['Guntur Sannam S4 Powder (40–60 Mesh)', 'Guntur Teja S17 Extra-Hot Powder', 'Cryo-Milled Fine Granulation (80 Mesh)', 'Steam-Sterilized Culinary Grade'],
+    origin: 'Guntur & Prakasam Agricultural Belt, Andhra Pradesh, India',
+    specifications: {
+      'Varietal Grades': 'Guntur Sannam S4 (Balanced) · Teja S17 (Extra Hot) · 334 Wonder Hot',
+      'Pungency / Heat Level (SHU)': '30,000–45,000 SHU (S4) · 50,000–75,000 SHU (Teja S17)',
+      'Color Value (ASTA 20.1)': '55 to 85 ASTA Units (Natural Capsanthin)',
+      'Particle Granulometry': '40 to 80 BSS Mesh (95% min passing, custom screen cuts available)',
+      'Moisture Content': 'Max 8.5% – 9.5% (ISO 939)',
+      'Total Ash / Acid-Insoluble Ash': 'Max 8.0% Total Ash · Max 1.25% Acid-Insoluble Ash',
+      'Non-Volatile Ether Extract': 'Min 12.0%',
+      'Aflatoxin & Sudan Dye Screen': 'EU/FDA Aflatoxin limits on request · Zero Sudan I–IV dyes',
+    },
+    packaging: ['25kg Multi-wall Kraft paper bags with poly liner', '20kg Vacuum metallized foil export cartons', 'Private-label retail pouches & foodservice jars (100g–5kg)'],
+    availability: 'available',
+    featured: true,
+    enquiryEnabled: true,
+    primaryApplications: ['Commercial Spice Blends & Curry Powders', 'Hot Sauces, Marinades & Ready Meals', 'Snack Seasonings & Extruded Food Coating', 'Retail & Foodservice Private Label'],
+    exportGateways: ['Chennai Port (INMAA)', 'Krishnapatnam Port (INKRI)', 'Nhava Sheva (INNSA)'],
     supportedIncoterms: ['FOB', 'CIF', 'CFR'],
   },
   {
@@ -688,6 +722,9 @@ export const masterCatalogProducts: CatalogProduct[] = [
  * Quick access lookup helper
  */
 export function getProductBySlug(slug: string): CatalogProduct | undefined {
+  if (slug === 'chilli-powder' || slug === 'red-chilli-powder') {
+    return masterCatalogProducts.find((p) => p.slug === 'guntur-chilli-powder' || p.id === 'guntur-chilli-powder');
+  }
   return masterCatalogProducts.find((p) => p.slug === slug || p.id === slug);
 }
 

@@ -216,7 +216,7 @@ export const seoConfigs: Record<string, PageSEOConfig> = {
       '@type': 'ItemList',
       name: 'Indian Agricultural Commodities & Spices',
       description: 'Export agricultural commodities and spices sourced from Tamil Nadu, Kerala, and Indian growing regions.',
-      numberOfItems: 7,
+      numberOfItems: 8,
       itemListElement: [
         {
           '@type': 'ListItem',
@@ -251,12 +251,18 @@ export const seoConfigs: Record<string, PageSEOConfig> = {
         {
           '@type': 'ListItem',
           position: 6,
+          name: 'Guntur Chilli Powder (Single-Origin)',
+          url: `${SITE_BASE_URL}/products/agro-products/guntur-chilli-powder/`,
+        },
+        {
+          '@type': 'ListItem',
+          position: 7,
           name: 'Tamil Nadu Moringa Leaf Powder',
           url: `${SITE_BASE_URL}/products/agro-products/moringa-leaf-powder/`,
         },
         {
           '@type': 'ListItem',
-          position: 7,
+          position: 8,
           name: 'Rice & Specialty Grains (Basmati & Regional Varieties)',
           url: `${SITE_BASE_URL}/products/agro-products/rice-basmati-non-basmati/`,
         },
